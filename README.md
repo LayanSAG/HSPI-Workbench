@@ -4,7 +4,7 @@ This repository provides step-by-step installation instructions and guided exerc
 
 > **Keep this page open** · Hold **Ctrl** on Windows or Linux, or **⌘ Command** on Mac, while clicking a link. You can also right-click and choose **Open link in new tab**.
 
-**[Download the workshop files](https://github.com/LayanSAG/HSPI-Workbench/raw/refs/heads/main/HSPI-Participants.zip)** · [Jump to the eight activities](#in-class)
+**[Download HSPI-Workbench.zip](https://github.com/LayanSAG/HSPI-Workbench/raw/refs/heads/main/HSPI-Workbench.zip)** · [Jump to the eight activities](#in-class)
 
 ## Install before the workshop
 
@@ -14,9 +14,12 @@ Use a Windows, Mac or Linux laptop with a charger, reliable internet and several
 
 ## 1. Get the workshop folder
 
-1. Click **Download the workshop files** above to get **HSPI-Participants.zip**. A ZIP is a folder packed into one file for downloading.
-2. Open **Downloads**. On Windows, right-click the ZIP, select **Extract All**, then **Extract**. On Mac, double-click the ZIP. On Linux, right-click the ZIP and select **Extract Here**.
-3. Open **HSPI-Participants**. If you see another folder with the same name, open it too. Stop when you see the **data**, **lessons** and **setup** folders alongside **requirements.txt**. Windows may show this file as **requirements**. Keep this folder open for Step 3.
+1. Click **Download HSPI-Workbench.zip** above.
+2. Open **Downloads** and extract **HSPI-Workbench.zip**.
+   - **Windows** · Right-click the ZIP, choose **Extract All**, keep the suggested **HSPI-Workbench** folder and click **Extract**.
+   - **Mac** · Double-click the ZIP. Finder creates the **HSPI-Workbench** folder.
+   - **Linux** · Right-click the ZIP and choose **Extract To**. Create and select a folder named **HSPI-Workbench** as the destination.
+3. Open **HSPI-Workbench**. You’ll see the **data**, **lessons** and **setup** folders alongside **requirements.txt**. Windows may show this file as **requirements**. Keep this folder open for Step 3.
 
 Everyone receives the same synthatic data.
 
