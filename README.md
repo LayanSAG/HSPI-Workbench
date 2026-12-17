@@ -15,9 +15,8 @@ Use a Windows or Mac laptop with a charger, reliable internet and several gigaby
 1. Click **Download the workshop files** above to get **HSPI-Participants.zip**. A ZIP is a folder packed into one file for downloading.
 2. Open **Downloads**. On Windows, right-click the ZIP, select **Extract All**, then **Extract**. On Mac, double-click the ZIP.
 3. Open the unpacked folder. If there is another folder inside, open it until you see **lessons**, **data**, **modules** and **requirements.txt** together. Windows may display the last file as **requirements**.
-4. Keep this folder open. Double-click **START.html** to read these instructions in your browser. If you already have this page open, stay here.
 
-Everyone receives the same fictional data. Leave the files together and skip any instruction on the slides to generate data. Never enter real patient details. The examples are for learning only.
+Everyone has the same synthatic data. 
 
 ## 2. Install two programs
 
