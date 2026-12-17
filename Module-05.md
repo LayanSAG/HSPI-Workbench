@@ -22,7 +22,7 @@ python -m streamlit run --server.address localhost lessons/05.2_chat_app_model_s
 
 ## 3. Look at the result
 
-A browser page titled **Health Chat (general vs. medical)** should open. If asked for an email in the command window, leave it blank and press Enter. If no page opens, copy the address printed next to **Local URL** into your browser. It is usually http://localhost:8501.
+A browser page titled **Health Chat (general vs. medical)** should open. If asked for an email in the command window, leave it blank and press Enter. If no page opens, open a **new tab** in your browser. Copy the address printed next to **Local URL**, paste it into the new tab and press Enter. It is usually http://localhost:8501.
 
 ## 4. Try it yourself
 
@@ -35,5 +35,6 @@ Return to the command window and press **Ctrl+C** once, even on Mac. Wait for **
 **If you get stuck** · If you see an error, keep the window open. Check that you copied the whole command and that Ollama is running. Show the instructor the module number and the last error line. If the chat page stops responding, check that the command window is still running the app.
 
 [Previous module](Module-04.md) · [Workshop menu](README.md#in-class) · [Next module](Module-06.md)
+
 
 
