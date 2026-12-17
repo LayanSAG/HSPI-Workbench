@@ -1,2 +1,149 @@
 # GEN AI IN HEALTHCARE
+
 This repository provides step-by-step installation instructions and guided exercises for each module, allowing participants to easily follow along throughout the HSPI AI Workshop.
+
+**[Download the workshop files](https://github.com/LayanSAG/HSPI-Workbench/raw/refs/heads/main/HSPI-Participants.zip)** · [Jump to the eight activities](#in-class)
+
+## Install before the workshop
+
+You can complete this setup without writing code. You’ll install two programs, download two AI models and run a check. **Stop when the check says “All set.”** We’ll do the activities together in class.
+
+Use a Windows or Mac laptop with a charger, reliable internet and several gigabytes of free space. Start before workshop day so the downloads have time to finish. If your workplace restricts software installation, contact your IT team ahead of time.
+
+## 1. Get the workshop folder
+
+1. Click **Download the workshop files** above to get **HSPI-Participants.zip**. A ZIP is a folder packed into one file for downloading.
+2. Open **Downloads**. On Windows, right-click the ZIP, select **Extract All**, then **Extract**. On Mac, double-click the ZIP.
+3. Open the unpacked folder. If there is another folder inside, open it until you see **lessons**, **data**, **modules** and **requirements.txt** together. Windows may display the last file as **requirements**.
+4. Keep this folder open. Double-click **START.html** to read these instructions in your browser. If you already have this page open, stay here.
+
+Everyone receives the same fictional data. Leave the files together and skip any instruction on the slides to generate data. Never enter real patient details. The examples are for learning only.
+
+## 2. Install two programs
+
+**Python** reads the instructions we prepared for each exercise.
+
+- **Windows** · Open the [Python 3.12.10 download page](https://www.python.org/downloads/release/python-31210/). Under Files, choose **Windows installer (64-bit)** for a typical Intel or AMD laptop. Open the downloaded file. Check **Add python.exe to PATH**, select **Install Now**, then **Close**. Keep the Python launcher selected if offered.
+- **Mac** · On the [same download page](https://www.python.org/downloads/release/python-31210/), choose **macOS 64-bit universal2 installer**. Open the downloaded package and follow the installation prompts.
+
+**Ollama** runs AI models on your laptop. A model is the part of the software that processes your words and produces a result.
+
+1. Go to [Download Ollama](https://ollama.com/download) and select your operating system.
+2. Open the download and follow the prompts. On Mac, move Ollama to Applications if asked.
+3. Open **Ollama** from Start on Windows or Applications on Mac. Complete setup if prompted and leave it running. You can minimize its window.
+
+You do not need a paid AI account, Git or a code editor.
+
+## 3. Open a command window
+
+A command is a line of text that tells your computer what to do. **Choose only your operating system below.** Paste commands into the command window, outside the Ollama chat box. Copy one line at a time, press **Enter** or **Return**, then wait until you can type again. Some steps finish silently.
+
+### Windows
+
+1. Return to the unpacked folder from Step 1. Click the address bar at the top of File Explorer where the folder path appears. Type **cmd** and press **Enter**. A window called Command Prompt opens.
+2. Copy each line with **Ctrl+C** and paste with **Ctrl+V** or a right-click. Run the first two lines. Look for the file name and **Python 3.12** followed by a final number. If either is missing, see Help below.
+
+```
+dir requirements.txt
+py -3.12 --version
+```
+
+3. Run these next two lines separately. The first creates a folder for the workshop’s extra software. The second tells this window to use it.
+
+```
+py -3.12 -m venv .venv
+.venv\Scripts\activate.bat
+```
+
+### Mac
+
+1. Press **Command+Space**, type **Terminal** and press **Return**.
+2. Type **cd** followed by one space. Drag the unpacked folder containing requirements.txt from Finder into Terminal. Press **Return**.
+3. Copy each line with **Command+C**, paste with **Command+V**, then press **Return**. Check that the file name appears and the version starts with **Python 3.12**.
+
+```
+ls requirements.txt
+python3.12 --version
+```
+
+4. Run these two lines separately to create and select a folder for the workshop’s extra software.
+
+```
+python3.12 -m venv .venv
+source .venv/bin/activate
+```
+
+## 4. Install the exercise tools
+
+Both Windows and Mac users continue here. Look for **(.venv)** at the start of the line where you type. Keep using this window.
+
+The first command updates Python’s installer. The second reads the shopping list of tools in requirements.txt and installs them together, including the chat app and search tools. The third checks that they work together.
+
+```
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+python -m pip check
+```
+
+Wait for each line to finish before starting the next. If installation reports an error, stop and see Help. The final line should say **No broken requirements found.**
+
+## 5. Download the two required models
+
+The first model writes replies. The second helps find passages related to a question. Run each line once. The downloads may take several minutes.
+
+```
+ollama pull llama3.2
+ollama pull nomic-embed-text
+ollama list
+```
+
+Look for **llama3.2** and **nomic-embed-text** in the list. Extra text such as `:latest` is fine. The instructor will demonstrate the optional medical model, MedGemma.
+
+## 6. Confirm you are ready
+
+```
+python setup/check_env.py
+```
+
+Look for **All 15 shared workshop files match the instructor copy** and **All set**. A warning about optional MedGemma is fine. If you see **[x]**, use the help below.
+
+**You’re ready.** You can close the window now. Keep the unpacked folder where it is. Bring the laptop you used today.
+
+## Help
+
+- **File not found** · Check that you extracted the ZIP. Repeat Step 3 from the folder that contains requirements.txt.
+- **py is not recognized** · Reopen Command Prompt. Try `python --version`. If it shows 3.12.x, use `python -m venv .venv` followed by the Windows activation line. Otherwise check Step 2.
+- **No (.venv) or missing Python tool** · Follow the reopening steps below, then repeat Step 4.
+- **Ollama unavailable** · Open the Ollama app, reopen the command window as described below and retry Step 5.
+- **Missing or changed data** · Extract a fresh copy of the instructor ZIP into a new folder. Repeat setup there. You do not need to reinstall Python or Ollama.
+- **Still stuck** · Save the step number and last error line. Ask the instructor for help. Leave out personal information.
+
+## Reopen on workshop day
+
+Open Ollama. Open the command window in the same unpacked folder as Step 3. Run only the line for your computer. You should see **(.venv)** again.
+
+**Windows Command Prompt**
+
+```
+.venv\Scripts\activate.bat
+```
+
+**Mac Terminal**
+
+```
+source .venv/bin/activate
+```
+
+## In class
+
+Open the module your instructor announces. You can also find these pages by opening START.html in your unpacked folder.
+
+- [Module 1 · How AI chooses words](Module-01.md)
+- [Module 2 · Turn a note into labeled fields](Module-02.md)
+- [Module 3 · Can a wrong answer pass a test?](Module-03.md)
+- [Module 4 · Watch a reply arrive](Module-04.md)
+- [Module 5 · Try a chat app](Module-05.md)
+- [Module 6 · Check an answer against its sources](Module-06.md)
+- [Module 7 · Give AI a lookup tool](Module-07.md)
+- [Module 8 · Review a draft before sharing](Module-08.md)
+
