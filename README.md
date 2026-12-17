@@ -34,7 +34,7 @@ Everyone receives the same synthatic data.
 
 **Ollama** runs AI models on your laptop. A model is the part of the software that processes your words and produces a result.
 
-1. Open [Download Ollama](https://ollama.com/download) in a **new tab** and select your operating system.
+1. Open [Download Ollama](https://ollama.com/download) in a **new tab** and select your operating system. Click on Download manually.
 2. Open the download and follow the prompts. On Mac, move Ollama to Applications if asked.
 3. Open **Ollama** from Start on Windows or Applications on Mac. Complete setup if prompted and leave it running. You can minimize its window.
 
