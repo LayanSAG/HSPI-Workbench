@@ -1,2 +1,2 @@
 # HSPI-Workbench
-The HSPI AI Workshop includes step-by-step setup instructions and hands-on exercises for healthcare practitioners and researchers. Use synthetic data to run AI models locally, build a chatbot, explore AI agents, and evaluate responses for accuracy, bias, and safety.
+This repository provides step-by-step installation instructions and guided exercises for each module, allowing participants to easily follow along throughout the HSPI AI Workshop.
