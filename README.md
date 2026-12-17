@@ -2,23 +2,28 @@
 
 This repository provides step-by-step installation instructions and guided exercises for each module, allowing participants to easily follow along throughout the HSPI AI Workshop.
 
+> **Keep this page open** · Hold **Ctrl** on Windows or Linux, or **⌘ Command** on Mac, while clicking a link. You can also right-click and choose **Open link in new tab**. In the downloaded START.html guide, links open in a new tab automatically.
+
 **[Download the workshop files](https://github.com/LayanSAG/HSPI-Workbench/raw/refs/heads/main/HSPI-Participants.zip)** · [Jump to the eight activities](#in-class)
 
 ## Install before the workshop
 
 You can complete this setup without writing code. You’ll install two programs, download two AI models and run a check. **Stop when the check says “All set.”** We’ll do the activities together in class.
 
-Use a Windows or Mac laptop with a charger, reliable internet and several gigabytes of free space. Start before workshop day so the downloads have time to finish. If your workplace restricts software installation, contact your IT team ahead of time.
+Use a Windows, Mac or Linux laptop with a charger, reliable internet and several gigabytes of free space. Start before workshop day so the downloads have time to finish. If your workplace restricts software installation, contact your IT team ahead of time.
 
 ## 1. Get the workshop folder
 
 1. Click **Download the workshop files** above to get **HSPI-Participants.zip**. A ZIP is a folder packed into one file for downloading.
-2. Open **Downloads**. On Windows, right-click the ZIP, select **Extract All**, then **Extract**. On Mac, double-click the ZIP.
+2. Open **Downloads**. On Windows, right-click the ZIP, select **Extract All**, then **Extract**. On Mac, double-click the ZIP. On Linux, right-click the ZIP and select **Extract Here**.
 3. Open the unpacked folder. If there is another folder inside, open it until you see **lessons**, **data**, **modules** and **requirements.txt** together. Windows may display the last file as **requirements**.
+4. Keep this folder open. Double-click **START.html** to read these instructions in your browser. If you already have this page open, stay here.
 
-Everyone has the same synthatic data. 
+Everyone receives the same fictional data. Leave the files together and skip any instruction on the slides to generate data. Never enter real patient details. The examples are for learning only.
 
 ## 2. Install two programs
+
+### Windows and Mac
 
 **Python** reads the instructions we prepared for each exercise.
 
@@ -30,6 +35,26 @@ Everyone has the same synthatic data.
 1. Go to [Download Ollama](https://ollama.com/download) and select your operating system.
 2. Open the download and follow the prompts. On Mac, move Ollama to Applications if asked.
 3. Open **Ollama** from Start on Windows or Applications on Mac. Complete setup if prompted and leave it running. You can minimize its window.
+
+### Linux
+
+Python runs the exercises. Ollama runs the AI models. The commands below are for **Ubuntu 24.04 LTS**. On other Linux distributions, use your system’s software manager to install Python 3.12 with venv support, curl and zstd, then follow the [Ollama Linux instructions](https://docs.ollama.com/linux). Continue at Step 3 when both programs are installed.
+
+1. On Ubuntu, press **Ctrl+Alt+T** to open Terminal. Copy one line at a time with **Ctrl+C** from this page. Paste into Terminal with **Ctrl+Shift+V** and press **Enter**. Wait for each command to finish. If asked for your computer password, type it and press Enter. The letters stay hidden. If asked to continue, type **Y** and press Enter.
+2. These commands refresh Ubuntu’s software list and install the required tools. If you lack permission to install software, contact your IT team.
+
+```
+sudo apt update
+sudo apt install python3.12 python3.12-venv curl zstd
+```
+
+3. Run the following line to download and run the [official Ollama installer](https://docs.ollama.com/linux).
+
+```
+curl -fsSL https://ollama.com/install.sh | sh
+```
+
+4. Run `ollama list`. An empty list with column headings is fine. If it cannot connect, run `ollama serve` and leave that window open. Use a separate Terminal for Step 3.
 
 You do not need a paid AI account, Git or a code editor.
 
@@ -72,9 +97,21 @@ python3.12 -m venv .venv
 source .venv/bin/activate
 ```
 
+### Linux
+
+1. Open the extracted folder containing **requirements.txt** in your file manager. Right-click an empty space and select **Open in Terminal**. If that option is missing, open Terminal, type **cd** followed by a space, drag the folder into the window and press **Enter**.
+2. Use **Ctrl+Shift+V** to paste each line separately. Press **Enter** after each. The first two lines should show the file name and Python 3.12.x. The last two create and select the workshop’s software folder.
+
+```
+ls requirements.txt
+python3.12 --version
+python3.12 -m venv .venv
+source .venv/bin/activate
+```
+
 ## 4. Install the exercise tools
 
-Both Windows and Mac users continue here. Look for **(.venv)** at the start of the line where you type. Keep using this window.
+Windows, Mac and Linux users continue here. Look for **(.venv)** at the start of the line where you type. Keep using this window.
 
 The first command updates Python’s installer. The second reads the shopping list of tools in requirements.txt and installs them together, including the chat app and search tools. The third checks that they work together.
 
@@ -113,13 +150,13 @@ Look for **All 15 shared workshop files match the instructor copy** and **All se
 - **File not found** · Check that you extracted the ZIP. Repeat Step 3 from the folder that contains requirements.txt.
 - **py is not recognized** · Reopen Command Prompt. Try `python --version`. If it shows 3.12.x, use `python -m venv .venv` followed by the Windows activation line. Otherwise check Step 2.
 - **No (.venv) or missing Python tool** · Follow the reopening steps below, then repeat Step 4.
-- **Ollama unavailable** · Open the Ollama app, reopen the command window as described below and retry Step 5.
+- **Ollama unavailable** · On Linux, run `ollama serve` in a separate terminal if needed. On Windows or Mac, open the Ollama app. Then reopen the command window as described below and retry Step 5.
 - **Missing or changed data** · Extract a fresh copy of the instructor ZIP into a new folder. Repeat setup there. You do not need to reinstall Python or Ollama.
 - **Still stuck** · Save the step number and last error line. Ask the instructor for help. Leave out personal information.
 
 ## Reopen on workshop day
 
-Open Ollama. Open the command window in the same unpacked folder as Step 3. Run only the line for your computer. You should see **(.venv)** again.
+On Windows and Mac, open Ollama. On Linux, check that `ollama list` responds and start `ollama serve` in a separate window if needed. Open the command window in the same unpacked folder as Step 3. Run only the line for your computer. You should see **(.venv)** again.
 
 **Windows Command Prompt**
 
@@ -127,7 +164,7 @@ Open Ollama. Open the command window in the same unpacked folder as Step 3. Run 
 .venv\Scripts\activate.bat
 ```
 
-**Mac Terminal**
+**Mac or Linux Terminal**
 
 ```
 source .venv/bin/activate
@@ -145,4 +182,3 @@ Open the module your instructor announces. You can also find these pages by open
 - [Module 6 · Check an answer against its sources](Module-06.md)
 - [Module 7 · Give AI a lookup tool](Module-07.md)
 - [Module 8 · Review a draft before sharing](Module-08.md)
-

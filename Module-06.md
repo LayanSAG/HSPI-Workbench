@@ -4,6 +4,8 @@ The computer searches the class articles first. It then asks AI to answer using 
 
 **With your instructor** · Watch how the computer represents text with numbers and uses them to find similar passages.
 
+To open links in a new tab, hold **Ctrl** on Windows or Linux or **Command** on Mac while clicking.
+
 ## 1. Get ready
 
 Use the command window from installation. If you see **(.venv)** and can type, stay there. Otherwise [reopen the workshop window](README.md#reopen-on-workshop-day). Use fictional examples only. Never enter real patient details or use replies for care.
@@ -12,7 +14,7 @@ Everyone has the same 12 articles. The built-in question asks how warfarin is mo
 
 ## 2. Run the activity
 
-Copy the entire line below. Click in the command window, paste it and press **Enter**. Use **Ctrl+V** on Windows or **Command+V** on Mac. The instructions are already written for you.
+Copy the entire line below. Click in the command window, paste it and press **Enter**. Use **Ctrl+V** on Windows, **Ctrl+Shift+V** on Linux or **Command+V** on Mac. The instructions are already written for you.
 
 ```
 python lessons/06.4_rag_answer.py
@@ -30,7 +32,8 @@ Choose one claim from the reply. Find its bracketed label and scroll back to the
 
 Show a partner one supported claim or one missing citation. Why might a citation alone be insufficient?
 
-**If you get stuck** · If you see an error, keep the window open. Check that you copied the whole command and that Ollama is open. Show the instructor the module number and the last error line. The wording of AI replies can vary across laptops.
+**If you get stuck** · If you see an error, keep the window open. Check that you copied the whole command and that Ollama is running. Show the instructor the module number and the last error line. The wording of AI replies can vary across laptops.
 
 [Previous module](Module-05.md) · [Workshop menu](README.md#in-class) · [Next module](Module-07.md)
+
 
