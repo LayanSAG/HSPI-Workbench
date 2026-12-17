@@ -2,7 +2,7 @@
 
 This repository provides step-by-step installation instructions and guided exercises for each module, allowing participants to easily follow along throughout the HSPI AI Workshop.
 
-> **Keep this page open** · Hold **Ctrl** on Windows or Linux, or **⌘ Command** on Mac, while clicking a link. You can also right-click and choose **Open link in new tab**. In the downloaded START.html guide, links open in a new tab automatically.
+> **Keep this page open** · Hold **Ctrl** on Windows or Linux, or **⌘ Command** on Mac, while clicking a link. You can also right-click and choose **Open link in new tab**.
 
 **[Download the workshop files](https://github.com/LayanSAG/HSPI-Workbench/raw/refs/heads/main/HSPI-Participants.zip)** · [Jump to the eight activities](#in-class)
 
@@ -16,7 +16,7 @@ Use a Windows, Mac or Linux laptop with a charger, reliable internet and several
 
 1. Click **Download the workshop files** above to get **HSPI-Participants.zip**. A ZIP is a folder packed into one file for downloading.
 2. Open **Downloads**. On Windows, right-click the ZIP, select **Extract All**, then **Extract**. On Mac, double-click the ZIP. On Linux, right-click the ZIP and select **Extract Here**.
-3. Open the unpacked folder. If there is another folder inside, open it until you see **lessons**, **data**, **modules** and **requirements.txt** together. Windows may display the last file as **requirements**.
+3. Open **HSPI-Participants**. If you see another folder with the same name, open it too. Stop when you see the **data**, **lessons** and **setup** folders alongside **requirements.txt**. Windows may show this file as **requirements**. Keep this folder open for Step 3.
 
 Everyone receives the same synthatic data.
 
@@ -26,18 +26,18 @@ Everyone receives the same synthatic data.
 
 **Python** reads the instructions we prepared for each exercise.
 
-- **Windows** · Open the [Python 3.12.10 download page](https://www.python.org/downloads/release/python-31210/). Under Files, choose **Windows installer (64-bit)** for a typical Intel or AMD laptop. Open the downloaded file. Check **Add python.exe to PATH**, select **Install Now**, then **Close**. Keep the Python launcher selected if offered.
-- **Mac** · On the [same download page](https://www.python.org/downloads/release/python-31210/), choose **macOS 64-bit universal2 installer**. Open the downloaded package and follow the installation prompts.
+- **Windows** · Open the [Python 3.12.10 download page](https://www.python.org/downloads/release/python-31210/) in a **new tab**. Under Files, choose **Windows installer (64-bit)** for a typical Intel or AMD laptop. Open the downloaded file. Check **Add python.exe to PATH**, select **Install Now**, then **Close**. Keep the Python launcher selected if offered.
+- **Mac** · Open the [Python download page](https://www.python.org/downloads/release/python-31210/) in a **new tab**. Choose **macOS 64-bit universal2 installer**. Open the downloaded package and follow the installation prompts.
 
 **Ollama** runs AI models on your laptop. A model is the part of the software that processes your words and produces a result.
 
-1. Go to [Download Ollama](https://ollama.com/download) and select your operating system.
+1. Open [Download Ollama](https://ollama.com/download) in a **new tab** and select your operating system.
 2. Open the download and follow the prompts. On Mac, move Ollama to Applications if asked.
 3. Open **Ollama** from Start on Windows or Applications on Mac. Complete setup if prompted and leave it running. You can minimize its window.
 
 ### Linux
 
-Python runs the exercises. Ollama runs the AI models. The commands below are for **Ubuntu 24.04 LTS**. On other Linux distributions, use your system’s software manager to install Python 3.12 with venv support, curl and zstd, then follow the [Ollama Linux instructions](https://docs.ollama.com/linux). Continue at Step 3 when both programs are installed.
+Python runs the exercises. Ollama runs the AI models. The commands below are for **Ubuntu 24.04 LTS**. On other Linux distributions, use your system’s software manager to install Python 3.12 with venv support, curl and zstd, then open the [Ollama Linux instructions](https://docs.ollama.com/linux) in a **new tab** and follow them. Continue at Step 3 when both programs are installed.
 
 1. On Ubuntu, press **Ctrl+Alt+T** to open Terminal. Copy one line at a time with **Ctrl+C** from this page. Paste into Terminal with **Ctrl+Shift+V** and press **Enter**. Wait for each command to finish. If asked for your computer password, type it and press Enter. The letters stay hidden. If asked to continue, type **Y** and press Enter.
 2. These commands refresh Ubuntu’s software list and install the required tools. If you lack permission to install software, contact your IT team.
@@ -47,7 +47,7 @@ sudo apt update
 sudo apt install python3.12 python3.12-venv curl zstd
 ```
 
-3. Run the following line to download and run the [official Ollama installer](https://docs.ollama.com/linux).
+3. Open the [official Ollama instructions](https://docs.ollama.com/linux) in a **new tab** to review the installer. Run the following line in Terminal.
 
 ```
 curl -fsSL https://ollama.com/install.sh | sh
@@ -140,7 +140,7 @@ Look for **llama3.2** and **nomic-embed-text** in the list. Extra text such as `
 python setup/check_env.py
 ```
 
-Look for **All 15 shared workshop files match the instructor copy** and **All set**. A warning about optional MedGemma is fine. If you see **[x]**, use the help below.
+Look for **All 14 shared workshop files match the instructor copy** and **All set**. A warning about optional MedGemma is fine. If you see **[x]**, use the help below.
 
 **You’re ready.** You can close the window now. Keep the unpacked folder where it is. Bring the laptop you used today.
 
@@ -171,7 +171,7 @@ source .venv/bin/activate
 
 ## In class
 
-Open the module your instructor announces. You can also find these pages by opening START.html in your unpacked folder.
+Open the module your instructor announces in a **new tab**. Right-click its link and choose **Open link in new tab** to keep this guide open.
 
 - [Module 1 · How AI chooses words](Module-01.md)
 - [Module 2 · Turn a note into labeled fields](Module-02.md)
