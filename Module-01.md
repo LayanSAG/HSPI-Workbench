@@ -9,7 +9,7 @@ To open links in a new tab, hold **Ctrl** on Windows or Linux or **Command** on 
 ## 1. Open the shared example
 
 1. If this is your first time, complete [installation](README.md) first. In the **HSPI-Workbench** command window, look for **(.venv)**. If the window is closed, [reopen it here](README.md#reopen-on-workshop-day).
-2. Use the copy button on the box below. Click in the command window, paste with **Ctrl+V** on Windows, **Command+V** on Mac or **Ctrl+Shift+V** on Linux, then press **Enter**. Run one box at a time.
+2. Use the copy button on the box below. Click in the command window, paste then press **Enter**. Run one box at a time.
 3. This command displays the first fictional note from **data/clinical_notes.jsonl**. It leaves the file unchanged. Use only workshop data. Never use real patient details or rely on these results for care.
 
 ```
