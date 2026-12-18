@@ -235,7 +235,7 @@ Look for **All 14 shared workshop files match the instructor copy** and **All se
 
 ## Reopen on workshop day
 
-**If your workshop window is still open and you see `(.venv)`, [skip to the activities](#in-class).**
+**If your workshop command window is still open and you see `(.venv)`, [skip to the activities](#in-class).**
 
 Come back here whenever you close the command window or restart your computer. You only need to reopen the folder and reactivate the workshop environment. You don’t need to reinstall anything. Follow the steps for your computer below.
 
