@@ -241,10 +241,9 @@ Come back here whenever you close the command window or restart your computer. Y
 
 ### Windows
 
-1. Open **Ollama** from the Start menu and minimize it. You can ignore the “Run Ollama” message.
-2. Open **File Explorer** and go to **Downloads**. Double-click the **HSPI-Workbench** folder you used during setup. Leave the ZIP file closed. You should see **requirements.txt** (Windows may show **requirements**).
-3. Click the address bar at the top of File Explorer, type `cmd` and press **Enter**. Command Prompt opens in the workshop folder.
-4. Paste this command and press **Enter** to reactivate the workshop environment.
+1. Open **File Explorer** and go to **Downloads**. Double-click the **HSPI-Workbench** folder you used during setup. Leave the ZIP file closed. You should see **requirements.txt** (Windows may show **requirements**).
+2. Click the address bar at the top of File Explorer, type `cmd` and press **Enter**. Command Prompt opens in the workshop folder.
+3. Paste this command and press **Enter** to reactivate the workshop environment.
 
 ```
 .venv\Scripts\activate.bat
@@ -252,11 +251,10 @@ Come back here whenever you close the command window or restart your computer. Y
 
 ### Mac
 
-1. Open **Ollama** from Applications and minimize it. Ignore the “Run Ollama” message if it appears.
-2. In **Finder**, open **Downloads** and find the **HSPI-Workbench** folder you used during setup.
-3. Press **Command + Space**, type **Terminal** and press **Return**.
-4. Type `cd` followed by one space. Drag the **HSPI-Workbench** folder from Finder into Terminal and press **Return**.
-5. Paste this command and press **Return** to reactivate the workshop environment.
+1. In **Finder**, open **Downloads** and find the **HSPI-Workbench** folder you used during setup.
+2. Press **Command + Space**, type **Terminal** and press **Return**.
+3. Type `cd` followed by one space. Drag the **HSPI-Workbench** folder from Finder into Terminal and press **Return**.
+4. Paste this command and press **Return** to reactivate the workshop environment.
 
 ```
 source .venv/bin/activate
@@ -266,19 +264,7 @@ source .venv/bin/activate
 
 1. In your file manager, open **Downloads → HSPI-Workbench** or the folder you used during setup.
 2. Right-click an empty space inside the folder and choose **Open in Terminal**. If that option is missing, open Terminal, type `cd` followed by a space, drag the folder into Terminal and press **Enter**.
-3. Paste this command and press **Enter** to check that Ollama is running.
-
-```
-ollama list
-```
-
-If you see your models, skip the next command. If Ollama cannot connect, open a **second** Terminal window and run this command there. Leave that window open.
-
-```
-ollama serve
-```
-
-In the **first** Terminal window, paste this command and press **Enter** to reactivate the workshop environment.
+3. Paste this command and press **Enter** to reactivate the workshop environment.
 
 ```
 source .venv/bin/activate
@@ -287,6 +273,12 @@ source .venv/bin/activate
 ### Check that you’re ready
 
 Look for **`(.venv)`** at the beginning of the line. Once you see it, keep this window open and [return to your module](#in-class). If you see a message about a missing file or path, check that you opened the same folder you used during installation.
+
+**If an exercise later says it cannot connect to Ollama**, open Ollama from the Start menu on Windows or Applications on Mac, then try the exercise again. On Linux, open a second Terminal window and run the command below. Leave it running and retry the exercise in the first window.
+
+```
+ollama serve
+```
 
 ## In class
 
