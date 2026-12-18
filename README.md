@@ -4,7 +4,7 @@ This repository provides step-by-step installation instructions and guided exerc
 
 > **Keep this page open** · Hold **Ctrl** on Windows or Linux, or **⌘ Command** on Mac, while clicking a link. You can also right-click and choose **Open link in new tab**.
 
-**[Download HSPI-Workbench.zip](https://github.com/LayanSAG/HSPI-Workbench/raw/refs/heads/main/HSPI-Workbench.zip)** · [Jump to the eight activities](#in-class)
+**[Download HSPI-Workbench.zip](https://github.com/LayanSAG/HSPI-Workbench/raw/refs/heads/main/HSPI-Workbench.zip)** · [Jump to the eight modules](#in-class)
 
 ## Install before the workshop
 
@@ -282,9 +282,21 @@ ollama serve
 
 ## In class
 
+### Shared workshop data
+
+Everyone uses the same fictional examples in the **data** folder. The exercises open these files for you.
+
+| Shared data | How many? | Where to find it | What you’ll use it for |
+|---|---:|---|---|
+| Fictional clinical notes | 24 notes | `data/clinical_notes.jsonl` | Predict text, rewrite a plan and check details against the original. |
+| Questions with reference answers | 10 pairs | `data/qa_eval.jsonl` | Check whether an AI answer includes expected facts in Module 3. |
+| Short reference articles | 12 articles | `data/kb/` | Find supporting passages and check answers in Modules 6 and 7. |
+
+### Hands-on modules
+
 Start with Module 1 and work through the modules in order on your own computer. Each guide shows you how to read the shared fictional data, run the code and check your results. Open each module in a **new tab**. Right-click its link and choose **Open link in new tab** to keep this guide open.
 
-- [Module 1 · How AI chooses words](Module-01.md)
+- [Module 1 · How AI chooses words](Module-01.md) · Next-token prediction, temperature and streaming
 - [Module 2 · Turn a note into labeled fields](Module-02.md)
 - [Module 3 · Can a wrong answer pass a test?](Module-03.md)
 - [Module 4 · Watch a reply arrive](Module-04.md)
