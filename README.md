@@ -225,7 +225,13 @@ Look for **All 14 shared workshop files match the instructor copy** and **All se
 - **No (.venv) or missing Python tool** · Follow the reopening steps below, then repeat Step 4.
 - **Ollama unavailable** · On Linux, run `ollama serve` in a separate terminal if needed. On Windows or Mac, open the Ollama app. Then reopen the command window as described below and retry Step 5.
 - **Missing or changed data** · Extract a fresh copy of the instructor ZIP into a new folder. Repeat setup there. You do not need to reinstall Python or Ollama.
-- **Still stuck** · Save the step number and last error line. Ask the instructor for help. Leave out personal information.
+- **Still stuck? Try debugging with AI!** Debugging means finding out what went wrong and trying a fix. Open [ChatGPT](https://chatgpt.com/), [Claude](https://claude.ai/), [Gemini](https://gemini.google.com/) or your preferred AI assistant in a **new tab**.
+
+  Before pasting anything, remove personal or patient information, usernames in file paths, passwords and API keys. Copy this prompt into the chat and replace the brackets with your details.
+
+  > I’m new to coding and using [Windows, Mac or Linux]. I’m on Step [number] of the HSPI workshop. The instructions say [paste the relevant instruction]. I entered [paste the exact command or code] and got [paste the error message]. What went wrong? Explain it in plain language, give me one step at a time and tell me how to check whether it worked.
+
+  If you’re unsure what a suggested command does, ask the instructor before running it. Keep your step number and the last error line handy.
 
 ## Reopen on workshop day
 
