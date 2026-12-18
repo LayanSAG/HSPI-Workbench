@@ -206,7 +206,7 @@ When both downloads finish, check the list.
 ollama list
 ```
 
-Look for **llama3.2** and **nomic-embed-text** in the list. Extra text such as `:latest` is fine. The instructor will demonstrate the optional medical model, MedGemma.
+Look for **llama3.2** and **nomic-embed-text** in the list. Extra text such as `:latest` is fine. MedGemma is optional. You can complete every module with the two models listed above.
 
 ## 6. Confirm you are ready
 
@@ -282,7 +282,7 @@ ollama serve
 
 ## In class
 
-Open the module your instructor announces in a **new tab**. Right-click its link and choose **Open link in new tab** to keep this guide open.
+Start with Module 1 and work through the modules in order on your own computer. Each guide shows you how to read the shared fictional data, run the code and check your results. Open each module in a **new tab**. Right-click its link and choose **Open link in new tab** to keep this guide open.
 
 - [Module 1 · How AI chooses words](Module-01.md)
 - [Module 2 · Turn a note into labeled fields](Module-02.md)
