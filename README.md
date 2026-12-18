@@ -36,7 +36,10 @@ Everyone receives the same synthatic data.
 
 1. Open [Download Ollama](https://ollama.com/download) in a **new tab** and select your operating system. Click on **Download manually** (this step might take few mins).
 2. Open the download and follow the prompts. On Mac, move Ollama to Applications if asked.
-3. Open **Ollama** from Start on Windows or Applications on Mac. Complete setup if prompted and leave it running. You can minimize its window.
+3. Open **Ollama** from Start on Windows or Applications on Mac. If you see the following screens, follow these steps.
+4. On **Welcome to Ollama!**, click **Continue**.
+5. On **Create an account**, click **No thanks, I'll use Ollama locally** just below **Sign up**. You don’t need an account for this workshop.
+6. When you see **Run Ollama**, leave the app running and minimize the window. You can skip the `ollama` command shown on that screen. Go straight to [Step 3 · Open a command window](#3-open-a-command-window). You’ll download the two workshop models in Step 5.
 
 ### Linux
 
