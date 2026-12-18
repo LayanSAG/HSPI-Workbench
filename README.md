@@ -241,7 +241,7 @@ Come back here whenever you close the command window or restart your computer. Y
 
 ### Windows
 
-1. Open **File Explorer** and go to **Downloads**. Double-click the **HSPI-Workbench** folder you used during setup. Leave the ZIP file closed. You should see **requirements.txt** (Windows may show **requirements**).
+1. Open **HSPI-Workbench** folder you used during setup (not the ZIP folder).
 2. Click the address bar at the top of File Explorer, type `cmd` and press **Enter**. Command Prompt opens in the workshop folder.
 3. Paste this command and press **Enter** to reactivate the workshop environment.
 
@@ -251,7 +251,7 @@ Come back here whenever you close the command window or restart your computer. Y
 
 ### Mac
 
-1. In **Finder**, open **Downloads** and find the **HSPI-Workbench** folder you used during setup.
+1. Open **HSPI-Workbench** folder you used during setup (not the ZIP folder).
 2. Press **Command + Space**, type **Terminal** and press **Return**.
 3. Type `cd` followed by one space. Drag the **HSPI-Workbench** folder from Finder into Terminal and press **Return**.
 4. Paste this command and press **Return** to reactivate the workshop environment.
@@ -262,7 +262,7 @@ source .venv/bin/activate
 
 ### Linux
 
-1. In your file manager, open **Downloads → HSPI-Workbench** or the folder you used during setup.
+1. In your file manager, open **HSPI-Workbench** or the folder you used during setup (not the ZIP folder).
 2. Right-click an empty space inside the folder and choose **Open in Terminal**. If that option is missing, open Terminal, type `cd` followed by a space, drag the folder into Terminal and press **Enter**.
 3. Paste this command and press **Enter** to reactivate the workshop environment.
 
