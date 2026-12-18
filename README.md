@@ -56,6 +56,11 @@ Python runs the exercises. Ollama runs the AI models. The commands below are for
 
 ```
 sudo apt update
+```
+
+Once the update finishes, install the tools.
+
+```
 sudo apt install python3.12 python3.12-venv curl zstd
 ```
 
@@ -71,6 +76,8 @@ You do not need a paid AI account, Git or a code editor.
 
 ## 3. Open a command window
 
+> **Run one box at a time.** Click the copy icon on one box, paste into the command window and press **Enter** or **Return**. Wait until the computer is ready for another command before copying the next box.
+
 A command is a line of text that tells your computer what to do. **Choose only your operating system below.** Paste commands into the command window, outside the Ollama chat box. Copy one line at a time, press **Enter** or **Return**, then wait until you can type again. Some steps finish silently.
 
 ### Windows
@@ -80,6 +87,11 @@ A command is a line of text that tells your computer what to do. **Choose only y
 
 ```
 dir requirements.txt
+```
+
+When you see **requirements.txt**, check your Python version.
+
+```
 py -3.12 --version
 ```
 
@@ -87,6 +99,11 @@ py -3.12 --version
 
 ```
 py -3.12 -m venv .venv
+```
+
+Wait for the prompt to return, then activate the environment.
+
+```
 .venv\Scripts\activate.bat
 ```
 
@@ -98,6 +115,11 @@ py -3.12 -m venv .venv
 
 ```
 ls requirements.txt
+```
+
+When you see **requirements.txt**, check your Python version.
+
+```
 python3.12 --version
 ```
 
@@ -105,6 +127,11 @@ python3.12 --version
 
 ```
 python3.12 -m venv .venv
+```
+
+Wait for the prompt to return, then activate the environment.
+
+```
 source .venv/bin/activate
 ```
 
@@ -115,8 +142,23 @@ source .venv/bin/activate
 
 ```
 ls requirements.txt
+```
+
+When you see **requirements.txt**, check your Python version.
+
+```
 python3.12 --version
+```
+
+If you see **Python 3.12.x**, create the workshop folder for Python tools.
+
+```
 python3.12 -m venv .venv
+```
+
+Wait for the prompt to return, then activate the environment.
+
+```
 source .venv/bin/activate
 ```
 
@@ -128,7 +170,17 @@ The first command updates Python’s installer. The second reads the shopping li
 
 ```
 python -m pip install --upgrade pip
+```
+
+When the update finishes, install the workshop tools.
+
+```
 python -m pip install -r requirements.txt
+```
+
+Once installation finishes, check the tools.
+
+```
 python -m pip check
 ```
 
@@ -140,7 +192,17 @@ The first model writes replies. The second helps find passages related to a ques
 
 ```
 ollama pull llama3.2
+```
+
+Wait for the first download to finish, then download the second model.
+
+```
 ollama pull nomic-embed-text
+```
+
+When both downloads finish, check the list.
+
+```
 ollama list
 ```
 
