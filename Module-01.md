@@ -8,7 +8,7 @@ To open links in a new tab, hold **Ctrl** on Windows or Linux or **Command** on 
 
 ## 1. Get ready
 
-Use the command window from installation. If you see **(.venv)** and can type, stay there. Otherwise [reopen the workshop window](README.md#reopen-on-workshop-day). Use fictional examples only. Never enter real patient details or use replies for care.
+Use the command window from installation. If you see **(.venv)** and can type, stay there. Otherwise [reopen the workshop window](README.md#reopen-on-workshop-day). 
 
 The computer will ask for the same friendly tip three times. Guess which setting will give the most predictable wording.
 
