@@ -216,7 +216,7 @@ python setup/check_env.py
 
 Look for **All 14 shared workshop files match the instructor copy** and **All set**. A warning about optional MedGemma is fine. If you see **[x]**, use the help below.
 
-**You’re ready.** You can close the window now. Keep the unpacked folder where it is. Bring the laptop you used today.
+**All set - you're ready for the workshop.** You can close the window now. Keep the unpacked folder where it is. Bring the laptop you used today.
 
 ## Help
 
