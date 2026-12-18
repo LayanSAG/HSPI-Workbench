@@ -35,11 +35,17 @@ Everyone receives the same synthatic data.
 **Ollama** runs AI models on your laptop. A model is the part of the software that processes your words and produces a result.
 
 1. Open [Download Ollama](https://ollama.com/download) in a **new tab** and select your operating system. Click on **Download manually** (this step might take few mins).
-2. Open the download and follow the prompts. On Mac, move Ollama to Applications if asked.
-3. Open **Ollama** from Start on Windows or Applications on Mac. If you see the following screens, follow these steps.
-4. On **Welcome to Ollama!**, click **Continue**.
-5. On **Create an account**, click **No thanks, I'll use Ollama locally** just below **Sign up**. You don’t need an account for this workshop.
-6. When you see **Run Ollama**, leave the app running and minimize the window. You can skip the `ollama` command shown on that screen. Go straight to [Step 3 · Open a command window](#3-open-a-command-window). You’ll download the two workshop models in Step 5.
+2. **Open the downloaded installer and finish setting up Ollama.**
+   - **Windows** · Open **File Explorer → Downloads**. Double-click **OllamaSetup** (you may see **OllamaSetup.exe**). Follow the installation prompts. If Ollama doesn’t open automatically, open it from the **Start** menu.
+   - **Mac** · Open the downloaded file. Move **Ollama** to **Applications** if asked, then open it from there.
+
+   If these screens appear during setup, follow them in order.
+
+   1. On **Welcome to Ollama!**, click **Continue**.
+   2. On **Create an account**, click **No thanks, I'll use Ollama locally** below **Sign up**. You don’t need an account for this workshop.
+   3. On **Run Ollama**, minimize the window and leave Ollama running. You can skip the `ollama` command shown on that screen.
+
+   Continue to [Step 3 · Open a command window](#3-open-a-command-window). You’ll download the two workshop models in Step 5.
 
 ### Linux
 
